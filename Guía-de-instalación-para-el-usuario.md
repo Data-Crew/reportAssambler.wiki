@@ -63,4 +63,11 @@ Este instructivo te guía paso a paso para instalar Docker, descargar el proyect
 
 Esto iniciará Docker, construirá el entorno y abrirá el sistema del proyecto.
 
+Una vez adentro, se puede acceder a la interfaz gráfica haciendo:
+
+```bash
+
+streamlit run app/streamlit_launcher.py
+```
+
 
