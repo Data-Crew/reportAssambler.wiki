@@ -28,6 +28,22 @@ Este instructivo te guía paso a paso para instalar Docker, descargar el proyect
   - Activá **WSL2** si te lo ofrece.  
   - Reiniciá la PC si lo solicita.
 
+
+Si luego de instalar Docker y reiniciar la máquina te encontrás con este error:
+
+```
+Docker Desktop - WSL update failed
+
+An error occurred while updating WSL.
+
+You can manually update using wsl --update.
+```
+
+... te sugiero que:
+
+* Presiones `Inicio`
+* Escribas `Powershell`, hagas click derecho y selecciones **Ejecutar como administrador**
+* Actualizá WSL manualmente ejecutando `wsl --update` desde ese terminal
 ---
 
 📦 **3. Descargar el proyecto**
