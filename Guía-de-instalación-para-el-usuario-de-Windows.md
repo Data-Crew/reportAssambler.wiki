@@ -75,7 +75,7 @@ You can manually update using wsl --update.
 
 - Entrá a la carpeta `reportAssambler-main`.
 
-- Hacé doble clic sobre el archivo `start.bat`.
+- Hacé doble clic sobre el archivo `start.bat` (si la imagen ya esta buildeada en su lugar usa `restart.bat` para reiniciarla ).
 
 Esto iniciará Docker, construirá el entorno y abrirá el sistema del proyecto.
 
